@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fittr - Your Virtual Fitness Coach</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="font-sans text-gray-800 bg-light-color">
+    <nav class="navbar fixed w-full z-50 py-4 px-5 md:px-10 flex justify-between items-center">
+        <div class="logo text-3xl font-bold">FITTR</div>
+        <ul class="nav-links hidden md:flex space-x-8 lg:space-x-12 list-none">
+            <li><a href="#home" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Home</a></li>
+            <li><a href="#coaches" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Get a Coach</a></li>
+            <li><a href="#community" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Community</a></li>
+            <li><a href="#corporate" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Corporate Wellness</a></li>
+            <li><a href="#academy" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Academy</a></li>
+            <li><a href="#tracker" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Food Tracker</a></li>
+            <li><a href="login.html" class="signup-btn text-white py-2 px-6 rounded-full font-semibold">Sign Up</a></li>
+        </ul>
+        <div class="hamburger md:hidden cursor-pointer">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero flex flex-col md:flex-row items-center justify-between min-h-screen pt-40 pb-20 px-5 md:px-10 overflow-hidden">
+        <div class="hero-content flex-1 pr-0 md:pr-8 text-center md:text-left mb-12 md:mb-0">
+            <h1 class="text-4xl lg:text-5xl font-bold mb-4 leading-tight">Helping people live their <span class="text-primary-color block">BEST LIVES</span></h1>
+            <p class="text-lg text-text-color mb-8 leading-relaxed">Health on your mind? We have you covered. With more than 300,000 successful transformations, FITTR is leading the health and fitness revolution in the world!</p>
+            <div class="cta-buttons flex justify-center md:justify-start gap-4">
+                <a href="#coaches" class="btn-primary text-white py-3 px-8 rounded-full font-semibold">Get a Coach</a>
+                <a href="#tracker" class="btn-secondary py-3 px-8 rounded-full font-semibold">Track Your Food</a>
+            </div>
+        </div>
+        <div class="hero-slider flex-1 relative rounded-2xl shadow-xl w-full max-w-lg md:max-w-none">
+            <div class="slider-track animate-scroll-slow"> <!-- Added class -->
+            </div>
+        </div>
+    </section>
+
+    <section class="stats flex flex-col md:flex-row justify-around py-16 px-5 md:px-10 bg-white mx-5 md:mx-10 rounded-xl shadow-md gap-8 md:gap-0">
+        <div class="stat-item text-center">
+            <h3 class="text-5xl font-bold mb-2">700+</h3>
+            <p class="text-lg text-text-color">Expert Coaches</p>
+        </div>
+        <div class="stat-item text-center">
+            <h3 class="text-5xl font-bold mb-2">300K+</h3>
+            <p class="text-lg text-text-color">Transformations</p>
+        </div>
+        <div class="stat-item text-center">
+            <h3 class="text-5xl font-bold mb-2">95%</h3>
+            <p class="text-lg text-text-color">Success Rate</p>
+        </div>
+    </section>
+
+    <section id="coaches" class="coaches-section py-20 px-5 md:px-10 bg-white">
+        <h2 class="text-4xl font-bold text-center mb-12 text-dark-color">Our Expert Coaches</h2>
+        <div class="coaches-container grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-8">
+            </div>
+    </section>
+
+    <section id="testimonials" class="testimonials-section py-20 px-5 md:px-10 bg-gray-50 text-center">
+        <div class="testimonials-header mb-12">
+            <h2 class="text-4xl font-bold mb-4 text-dark-color">Client Testimonials</h2>
+            <p class="text-lg text-text-color">Here's what some of our happy clients have to say</p>
+        </div>
+
+        <div class="testimonial-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12 max-w-6xl mx-auto">
+            <div class="testimonial-card bg-white rounded-xl p-6 shadow-md flex flex-col items-center">
+                <div class="client-image w-24 h-24 rounded-full overflow-hidden mb-6 border-4">
+                    <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1887&q=80" alt="Rajan & Richa" class="w-full h-full object-cover">
+                </div>
+                <div class="client-info text-center">
+                    <span class="client-name text-2xl font-semibold mb-2 block">Rajan & Richa</span>
+                    <span class="client-title italic text-text-color mb-4 block">Busy doctors with kids</span>
+                    <p class="testimonial-text text-text-color leading-relaxed">"As busy doctors with kids, FITTR's easy-to-follow plans were a blessing! We finally found a program that fits our hectic schedule while delivering real results."</p>
+                </div>
+            </div>
+
+            <div class="testimonial-card bg-white rounded-xl p-6 shadow-md flex flex-col items-center">
+                <div class="client-image w-24 h-24 rounded-full overflow-hidden mb-6 border-4">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2088&q=80" alt="Shilpa Mehta" class="w-full h-full object-cover">
+                </div>
+                <div class="client-info text-center">
+                    <span class="client-name text-2xl font-semibold mb-2 block">Shilpa Mehta</span>
+                    <span class="client-title italic text-text-color mb-4 block">Fitness Transformation</span>
+                    <p class="testimonial-text text-text-color leading-relaxed">"FITTR inspired me to defeat low energy & body pain and get shredded! At 42, I'm in the best shape of my life thanks to my FITTR coach."</p>
+                </div>
+            </div>
+
+            <div class="testimonial-card bg-white rounded-xl p-6 shadow-md flex flex-col items-center">
+                <div class="client-image w-24 h-24 rounded-full overflow-hidden mb-6 border-4">
+                    <img src="https://images.unsplash.com/photo-1545167622-3a6ac756afa4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1912&q=80" alt="Dr. Anirudh Deepak" class="w-full h-full object-cover">
+                </div>
+                <div class="client-info text-center">
+                    <span class="client-name text-2xl font-semibold mb-2 block">Dr. Anirudh Deepak</span>
+                    <span class="client-title italic text-text-color mb-4 block">Weight Loss Journey</span>
+                    <p class="testimonial-text text-text-color leading-relaxed">"At 194 kg, I felt like a ticking time bomb... but FITTR gave me a new life! I've lost 85 kg and reversed all my obesity-related health issues."</p>
+                </div>
+            </div>
+        </div>
+
+       
+<div class="consultation-cta bg-primary-color text-white p-8 rounded-xl max-w-3xl mx-auto">
+    <h3 class="text-3xl font-bold mb-6 text-black" style="font-weight: 800;">GET FREE CONSULTATION</h3>
+    <a href="corporate-wellness.html" class="btn-primary py-3 px-8 rounded-full font-semibold inline-block">Book Now</a>
+</div>
+    </section>
+
+    <section id="community" class="community-section py-20 px-5 md:px-10 bg-gray-50">
+        <h2 class="text-4xl font-bold text-center mb-12 text-dark-color">Accountability Groups</h2>
+        <div class="groups-container grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 max-w-7xl mx-auto">
+            <div class="group-card bg-white rounded-xl p-8 shadow-md">
+                <h3 class="text-2xl font-semibold mb-4">Fittr - Pune</h3>
+                <p class="text-text-color mb-6 leading-relaxed">9 hours active daily. When the required consistency takes place around this group with a better time support...</p>
+                <a href="group-pune.html" class="know-more inline-flex items-center font-medium">Know More <i class="fas fa-arrow-right ml-2"></i></a>
+            </div>
+            <div class="group-card bg-white rounded-xl p-8 shadow-md">
+                <h3 class="text-2xl font-semibold mb-4">Fittr - UK</h3>
+                <p class="text-text-color mb-6 leading-relaxed">10 blocks active. We have the importance of committing better time support this group will be...</p>
+                <a href="group-uk.html" class="know-more inline-flex items-center font-medium">Know More <i class="fas fa-arrow-right ml-2"></i></a>
+            </div>
+            <div class="group-card bg-white rounded-xl p-8 shadow-md">
+                <h3 class="text-2xl font-semibold mb-4">Fittr - Delhi</h3>
+                <p class="text-text-color mb-6 leading-relaxed">7 hours active daily. Join our vibrant Delhi community for morning yoga sessions and nutrition talks...</p>
+                <a href="group-delhi.html" class="know-more inline-flex items-center font-medium">Know More <i class="fas fa-arrow-right ml-2"></i></a>
+            </div>
+            <div class="group-card bg-white rounded-xl p-8 shadow-md">
+                <h3 class="text-2xl font-semibold mb-4">Fittr - Goa</h3>
+                <p class="text-text-color mb-6 leading-relaxed">5 hours active daily. Beach workouts and sunset meditation sessions with our Goa fitness community...</p>
+                <a href="group-goa.html" class="know-more inline-flex items-center font-medium">Know More <i class="fas fa-arrow-right ml-2"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="corporate" class="corporate-section flex flex-col md:flex-row items-center py-20 px-5 md:px-10 bg-white">
+        <div class="corporate-content flex-1 pr-0 md:pr-12 text-center md:text-left mb-12 md:mb-0">
+            <h2 class="text-4xl font-bold mb-6 text-dark-color">Corporate Wellness Programs</h2>
+            <p class="text-lg text-text-color mb-8 leading-relaxed">Boost your team's productivity and health with our customized corporate wellness programs tailored for your organization's needs.</p>
+            <a href="corporate-wellness.html" class="btn-primary py-3 px-8 rounded-full font-semibold inline-block">Request Demo</a>
+        </div>
+        <div class="corporate-image flex-1">
+            <img src="https://images.unsplash.com/photo-1521791055366-0d553872125f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80" alt="Corporate Wellness" class="w-full rounded-xl">
+        </div>
+    </section>
+
+    <section id="academy" class="academy-section py-20 px-5 md:px-10 bg-gray-50">
+        <h2 class="text-4xl font-bold text-center mb-12 text-dark-color">Find Nearby Gyms & Academies</h2>
+        <div class="map-container flex flex-col lg:flex-row gap-8 max-w-6xl mx-auto">
+            <div class="map relative flex-1 min-h-[300px] lg:min-h-[500px] bg-gray-200 rounded-xl overflow-hidden shadow-lg">
+                <img src="https://imgv2-1-f.scribdassets.com/img/document/625666547/original/3fb30222fa/1?v=1" alt="Pune, Maharashtra Map" class="w-full h-full object-cover grayscale opacity-70">
+                <div class="map-marker" style="top: 30%; left: 45%;" data-gym="Fittr Elite Gym"></div>
+                <div class="map-marker" style="top: 35%; left: 50%;" data-gym="Power House Fitness"></div>
+                <div class="map-marker" style="top: 40%; left: 55%;" data-gym="Flex Gym & Spa"></div>
+                <div class="map-marker" style="top: 45%; left: 60%;" data-gym="Iron Paradise"></div>
+                <div class="map-marker" style="top: 50%; left: 65%;" data-gym="Zen Yoga Studio"></div>
+            </div>
+            <div class="gym-list flex-1">
+                <div class="gym-item bg-white p-6 mb-4 rounded-lg shadow-sm" data-gym="Fittr Elite Gym">
+                    <h3 class="text-xl font-semibold mb-1">Fittr Elite Gym</h3>
+                    <p class="text-text-color mb-1">123 Fitness St, Pune</p>
+                    <p class="distance font-semibold">0.5 km away</p>
+                </div>
+                <div class="gym-item bg-white p-6 mb-4 rounded-lg shadow-sm" data-gym="Power House Fitness">
+                    <h3 class="text-xl font-semibold mb-1">Power House Fitness</h3>
+                    <p class="text-text-color mb-1">456 Health Ave, Pune</p>
+                    <p class="distance font-semibold">1.2 km away</p>
+                </div>
+                <div class="gym-item bg-white p-6 mb-4 rounded-lg shadow-sm" data-gym="Flex Gym & Spa">
+                    <h3 class="text-xl font-semibold mb-1">Flex Gym & Spa</h3>
+                    <p class="text-text-color mb-1">789 Wellness Rd, Pune</p>
+                    <p class="distance font-semibold">2.0 km away</p>
+                </div>
+                <div class="gym-item bg-white p-6 mb-4 rounded-lg shadow-sm" data-gym="Iron Paradise">
+                    <h3 class="text-xl font-semibold mb-1">Iron Paradise</h3>
+                    <p class="text-text-color mb-1">101 Gains Blvd, Pune</p>
+                    <p class="distance font-semibold">3.5 km away</p>
+                </div>
+                <div class="gym-item bg-white p-6 mb-4 rounded-lg shadow-sm" data-gym="Zen Yoga Studio">
+                    <h3 class="text-xl font-semibold mb-1">Zen Yoga Studio</h3>
+                    <p class="text-text-color mb-1">202 Serenity Lane, Pune</p>
+                    <p class="distance font-semibold">4.1 km away</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="plans" class="plans-section py-20 px-5 md:px-10 bg-white text-center">
+        <div class="plans-header mb-12">
+            <h2 class="text-4xl font-bold mb-4 text-dark-color">The right plan for your health</h2>
+            <p class="text-lg text-text-color max-w-2xl mx-auto">Choose the perfect plan for your fitness needs. Flexible and easy to follow.</p>
+        </div>
+
+        <div class="plans-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <div class="plan-card bg-gray-50 rounded-xl p-8 shadow-sm">
+                <h3 class="text-2xl font-semibold mb-4">Fitness and Nutrition Coaching</h3>
+                <div class="plan-price text-4xl font-bold my-6">₹15,000 <span class="text-lg text-text-color">/ year</span></div>
+                <ul class="plan-features list-none mb-8 text-left">
+                    <li class="py-2 relative pl-6">Maintainability certified coaches</li>
+                    <li class="py-2 relative pl-6">Personalized diet and workout plans</li>
+                    <li class="py-2 relative pl-6">Weekly monitoring with coach</li>
+                    <li class="py-2 relative pl-6">Regular plan updates</li>
+                    <li class="py-2 relative pl-6">Continuous support</li>
+                </ul>
+                <button class="plan-btn text-white py-3 px-6 rounded-lg font-semibold w-full" data-plan="Fitness and Nutrition Coaching">Buy Now</button>
+            </div>
+
+            <div class="plan-card bg-gray-50 rounded-xl p-8 shadow-sm">
+                <h3 class="text-2xl font-semibold mb-4">Online Personal Training</h3>
+                <div class="plan-price text-4xl font-bold my-6">₹18,000 <span class="text-lg text-text-color">/ year</span></div>
+                <ul class="plan-features list-none mb-8 text-left">
+                    <li class="py-2 relative pl-6">Online 1-on1 personal workout training</li>
+                    <li class="py-2 relative pl-6">Certified and experienced professionals</li>
+                    <li class="py-2 relative pl-6">Complete workout guidance</li>
+                    <li class="py-2 relative pl-6">Customized plans</li>
+                    <li class="py-2 relative pl-6">Flexible scheduling</li>
+                </ul>
+                <button class="plan-btn text-white py-3 px-6 rounded-lg font-semibold w-full" data-plan="Online Personal Training">Buy Now</button>
+            </div>
+
+            <div class="plan-card bg-gray-50 rounded-xl p-8 shadow-sm">
+                <h3 class="text-2xl font-semibold mb-4">FITTR Kids</h3>
+                <div class="plan-price text-4xl font-bold my-6">₹10,000 <span class="text-lg text-text-color">/ year</span></div>
+                <ul class="plan-features list-none mb-8 text-left">
+                    <li class="py-2 relative pl-6">Online 1-on1 personal training</li>
+                    <li class="py-2 relative pl-6">Certified professionals for kids</li>
+                    <li class="py-2 relative pl-6">Fitness and nutrition activities</li>
+                    <li class="py-2 relative pl-6">Fun and engaging sessions</li>
+                    <li class="py-2 relative pl-6">5 sessions a week</li>
+                </ul>
+                <button class="plan-btn text-white py-3 px-6 rounded-lg font-semibold w-full" data-plan="FITTR Kids">Buy Now</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="tracker" class="tracker-section py-20 px-5 md:px-10 bg-white">
+        <h2 class="text-4xl font-bold text-center mb-12 text-dark-color">Track Your Food Intake</h2>
+
+        <div class="daily-tip-card p-6 rounded-xl mb-12 max-w-xl mx-auto text-center shadow-lg">
+            <h3 class="text-2xl font-semibold mb-3">Daily Health Tip</h3>
+            <p id="daily-tip" class="text-lg"></p>
+        </div>
+
+        <div class="calendar-container max-w-3xl mx-auto bg-white rounded-xl shadow-md p-8 mb-12">
+            <div class="calendar-header flex justify-between items-center mb-6">
+                <button id="prev-month" class="bg-transparent border-none text-2xl cursor-pointer"><i class="fas fa-chevron-left"></i></button>
+                <h3 id="current-month" class="text-2xl font-semibold">June 2025</h3>
+                <button id="next-month" class="bg-transparent border-none text-2xl cursor-pointer"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="calendar-grid grid grid-cols-7 gap-2" id="calendar">
+                </div>
+        </div>
+
+        <div class="food-log max-w-3xl mx-auto bg-white rounded-xl shadow-md p-8">
+            <h3 class="text-2xl font-semibold mb-6 text-dark-color">Food Log for <span id="selected-date-display">Today</span></h3>
+            <div class="food-input flex mb-6">
+                <input type="text" placeholder="Food item (e.g., Apple)" id="food-name-input" class="flex-1 py-3 px-4 border rounded-l-full focus:ring focus:ring-primary-color outline-none">
+                <input type="number" placeholder="Calories" id="food-calories-input" class="w-32 py-3 px-4 border border-l-0 focus:ring focus:ring-primary-color outline-none">
+                <button id="add-food" class="bg-primary-color text-white px-6 rounded-r-full cursor-pointer"><i class="fas fa-plus"></i></button>
+            </div>
+            <ul class="food-list list-none mb-6" id="food-list">
+                </ul>
+            <div class="flex justify-between items-center mb-4">
+                <p class="text-xl font-bold text-dark-color">Total Calories: <span id="total-calories" class="total-calories">0</span></p>
+                <button id="clear-log" class="clear-log-btn bg-gray-600 text-white py-2 px-6 rounded-full font-semibold hover:bg-gray-700 transition-colors duration-300">Clear Log</button>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark-color text-white py-16 px-5 md:px-10">
+        <div class="footer-content grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8 max-w-7xl mx-auto">
+            <div class="footer-section">
+                <h3 class="text-2xl font-semibold mb-6">FITTR</h3>
+                <p class="text-gray-400 leading-relaxed">Leading the health and fitness revolution worldwide with personalized coaching and community support.</p>
+            </div>
+            <div class="footer-section">
+                <h3 class="text-2xl font-semibold mb-6">Quick Links</h3>
+                <ul class="list-none">
+                    <li class="mb-3"><a href="#home" class="text-gray-400 hover:text-primary-color transition-colors duration-300">Home</a></li>
+                    <li class="mb-3"><a href="#coaches" class="text-gray-400 hover:text-primary-color transition-colors duration-300">Coaches</a></li>
+                    <li class="mb-3"><a href="#community" class="text-gray-400 hover:text-primary-color transition-colors duration-300">Community</a></li>
+                    <li class="mb-3"><a href="#corporate" class="text-gray-400 hover:text-primary-color transition-colors duration-300">Corporate</a></li>
+                    <li class="mb-3"><a href="#tracker" class="text-gray-400 hover:text-primary-color transition-colors duration-300">Food Tracker</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h3 class="text-2xl font-semibold mb-6">Contact</h3>
+                <p class="text-gray-400 mb-3">support@fittr.com</p>
+                <p class="text-gray-400 mb-6">+91 (555) 123-4567</p>
+                <div class="social-icons flex gap-4">
+                    <a href="#" class="text-white text-xl hover:text-primary-color transition-colors duration-300"><i class="fab fa-facebook"></i></a>
+                    <a href="#" class="text-white text-xl hover:text-primary-color transition-colors duration-300"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="text-white text-xl hover:text-primary-color transition-colors duration-300"><i class="fab fa-twitter"></i></a>
+                    <a href="#" class="text-white text-xl hover:text-primary-color transition-colors duration-300"><i class="fab fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h3 class="text-2xl font-semibold mb-6">Location</h3>
+                <p class="text-gray-400 leading-relaxed">Fittr Headquarters<br>123 Health Street<br>Fitness City, FIT 90210</p>
+            </div>
+        </div>
+        <div class="footer-bottom text-center pt-8 border-t border-gray-700 text-gray-400">
+            <p>&copy; 2025 All rights reserved to PRITY PRAJAPATI.</p>
+        </div>
+    </footer>
+
+    <div class="notification fixed bottom-8 right-8 bg-primary-color text-white py-4 px-6 rounded-lg shadow-lg opacity-0 transform translate-y-20 z-50 transition-all duration-300 ease-in-out" id="notification">
+        <p id="notification-message"></p>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Check if user is logged in
+            const isLoggedIn = localStorage.getItem('isLoggedIn');
+            const currentUser = JSON.parse(localStorage.getItem('currentUser'));
+            
+            if (isLoggedIn === 'true' && currentUser) {
+                // User is logged in - you can update UI accordingly
+                console.log(`Welcome back, ${currentUser.name}`);
+            }
+            
+            // Mobile menu toggle
+            const hamburger = document.querySelector('.hamburger');
+            const navLinks = document.querySelector('.nav-links');
+            
+            hamburger.addEventListener('click', function() {
+                hamburger.classList.toggle('active');
+                navLinks.classList.toggle('active');
+            });
+    
+            // Close mobile menu when clicking a link
+            document.querySelectorAll('.nav-links a').forEach(link => {
+                link.addEventListener('click', function() {
+                    hamburger.classList.remove('active');
+                    navLinks.classList.remove('active');
+                });
+            });
+        });
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>

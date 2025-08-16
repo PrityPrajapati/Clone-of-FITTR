@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FITTR - UK Accountability Group</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Specific styles for group pages */
+        .group-page {
+            padding-top: 100px; /* Adjust for fixed navbar */
+            min-height: 100vh;
+            background-color: var(--light-color);
+        }
+
+        .group-header {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+
+        .group-header h2 {
+            font-size: 3rem;
+            font-weight: bold;
+            margin-bottom: 1rem;
+        }
+
+        .group-header p {
+            font-size: 1.25rem;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .group-details {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        .group-info, .group-activities, .group-stats-section {
+            background-color: white;
+            padding: 2.5rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .group-info h3, .group-activities h3, .group-stats-section h3 {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 1.5rem;
+        }
+
+        .group-activities ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .group-activities li {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            position: relative;
+            padding-left: 1.5rem;
+            color: var(--text-color);
+        }
+
+        .group-activities li:before {
+            content: "•";
+            color: var(--secondary-color);
+            position: absolute;
+            left: 0;
+            font-weight: bold;
+        }
+
+        .group-stats {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .group-stats .stat-item {
+            text-align: center;
+            flex: 1;
+            min-width: 150px;
+        }
+
+        .group-stats .stat-item h4 {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: var(--dark-color);
+            margin-bottom: 0.5rem;
+        }
+
+        .group-stats .stat-item p {
+            font-size: 1.1rem;
+            color: var(--text-color);
+        }
+
+        .join-btn {
+            display: block;
+            width: fit-content;
+            margin: 2rem auto 0;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            box-shadow: 0 10px 20px rgba(255, 107, 107, 0.2);
+        }
+
+        .join-btn:hover {
+            background-color: #ff5252;
+            transform: translateY(-3px);
+            box-shadow: 0 15px 30px rgba(255, 107, 107, 0.3);
+        }
+
+        @media (max-width: 768px) {
+            .group-page {
+                padding-top: 80px;
+            }
+            .group-header h2 {
+                font-size: 2rem;
+            }
+            .group-header p {
+                font-size: 1rem;
+            }
+            .group-details {
+                padding: 0 1rem;
+            }
+            .group-info, .group-activities, .group-stats-section {
+                padding: 1.5rem;
+            }
+            .group-info h3, .group-activities h3, .group-stats-section h3 {
+                font-size: 1.5rem;
+            }
+            .group-stats {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-light-color">
+    <nav class="navbar fixed w-full z-50 py-4 px-5 md:px-10 flex justify-between items-center">
+        <div class="logo text-3xl font-bold">FITTR</div>
+        <ul class="nav-links hidden md:flex space-x-8 lg:space-x-12 list-none">
+            <li><a href="index.html#home" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Home</a></li>
+            <li><a href="index.html#coaches" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Get a Coach</a></li>
+            <li><a href="index.html#community" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Community</a></li>
+            <li><a href="index.html#corporate" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Corporate Wellness</a></li>
+            <li><a href="index.html#academy" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Academy</a></li>
+            <li><a href="index.html#tracker" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Food Tracker</a></li>
+            <li><a href="login.html" class="signup-btn text-white py-2 px-6 rounded-full font-semibold">Sign Up</a></li>
+        </ul>
+        <div class="hamburger md:hidden cursor-pointer">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+    </nav>
+
+    <main class="group-page">
+        <div class="group-header">
+            <h2>FITTR UK Accountability Group</h2>
+            <p>Join our thriving community in the UK and connect with fitness enthusiasts across the region!</p>
+        </div>
+
+        <div class="group-details">
+            <div class="group-info">
+                <h3>About Our Group</h3>
+                <p class="text-text-color leading-relaxed">
+                    The FITTR UK Accountability Group brings together individuals from across the United Kingdom who are committed to their health and fitness goals. We provide a virtual space for support, encouragement, and shared learning. Our diverse community includes members with various fitness levels and aspirations, ensuring that everyone finds the motivation and resources they need to succeed. We regularly host online events and discussions to keep the community engaged and informed about the latest in health and fitness.
+                </p>
+            </div>
+
+            <div class="group-activities">
+                <h3>Key Activities & Benefits</h3>
+                <ul>
+                    <li>Daily motivation and progress updates within the group.</li>
+                    <li>Live online workshops with UK-based fitness experts.</li>
+                    <li>Access to a curated library of home workout routines and nutrition plans.</li>
+                    <li>Virtual group challenges with leaderboards and prizes.</li>
+                    <li>Supportive online forum for questions and discussions.</li>
+                    <li>Webinars on mental wellness and healthy habits tailored for UK lifestyle.</li>
+                    <li>Opportunities for local meetups and group activities (e.g., park runs, gym sessions).</li>
+                </ul>
+            </div>
+
+            <div class="group-stats-section">
+                <h3>Our Group's Impact</h3>
+                <div class="group-stats">
+                    <div class="stat-item">
+                        <h4>900+</h4>
+                        <p>Active Members</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>700+</h4>
+                        <p>Success Stories</p>
+                    </div>
+                    <div class="stat-item">
+                        <h4>5</h4>
+                        <p>Years Active</p>
+                    </div>
+                </div>
+                
+                <button class="join-btn" id="join-group">Join This Group</button>
+            </div>
+        </div>
+    </main>
+
+    <div class="notification fixed bottom-8 right-8 bg-primary-color text-white py-4 px-6 rounded-lg shadow-lg opacity-0 transform translate-y-20 z-50 transition-all duration-300 ease-in-out" id="notification">
+        <p id="notification-message"></p>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Join group button functionality using the shared showNotification
+            const joinBtn = document.getElementById('join-group');
+            joinBtn.addEventListener('click', function() {
+                // In a real application, this would trigger backend logic to add user to group
+                showNotification('You joined the UK group! Check your WhatsApp for the invite link.');
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FITTR - Corporate Wellness Consultation</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* Specific styles for this page - moved from original inline style */
+        .consultation-container {
+            display: flex;
+            min-height: 100vh;
+            padding-top: 80px; /* Adjust for fixed navbar height */
+        }
+
+        .consultation-image {
+            flex: 1;
+            background: url('https://images.unsplash.com/photo-1521791055366-0d553872125f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80') center/cover no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .consultation-form {
+            flex: 1;
+            padding: 4rem;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        .consultation-header {
+            margin-bottom: 2rem;
+        }
+
+        .form-group {
+            margin-bottom: 1.5rem;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--dark-color);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 0.75rem 1rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 0.5rem;
+            font-size: 1rem;
+            color: var(--text-color);
+            background-color: #f8f9fa;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-color);
+            box-shadow: 0 0 0 3px rgba(255, 107, 107, 0.2);
+        }
+
+        .phone-group {
+            display: flex;
+            gap: 0.5rem;
+        }
+
+        .phone-group select {
+            flex-shrink: 0;
+            width: 100px;
+        }
+
+        .phone-group input {
+            flex-grow: 1;
+        }
+
+        .submit-btn {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.5rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .submit-btn:hover {
+            background-color: #ff5252;
+        }
+
+        @media (max-width: 768px) {
+            .consultation-container {
+                flex-direction: column;
+                padding-top: 0; /* Remove top padding for mobile */
+            }
+            .consultation-image {
+                min-height: 250px;
+            }
+            .consultation-form {
+                padding: 2rem;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-light-color">
+    <nav class="navbar fixed w-full z-50 py-4 px-5 md:px-10 flex justify-between items-center">
+        <div class="logo text-3xl font-bold">FITTR</div>
+        <ul class="nav-links hidden md:flex space-x-8 lg:space-x-12 list-none">
+            <li><a href="index.html#home" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Home</a></li>
+            <li><a href="index.html#coaches" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Get a Coach</a></li>
+            <li><a href="index.html#community" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Community</a></li>
+            <li><a href="index.html#corporate" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Corporate Wellness</a></li>
+            <li><a href="index.html#academy" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Academy</a></li>
+            <li><a href="index.html#tracker" class="nav-link-item text-dark-color font-medium hover:text-primary-color transition-colors duration-300">Food Tracker</a></li>
+            <li><a href="login.html" class="signup-btn text-white py-2 px-6 rounded-full font-semibold">Sign Up</a></li>
+        </ul>
+        <div class="hamburger md:hidden cursor-pointer">
+            <div class="line"></div>
+            <div class="line"></div>
+            <div class="line"></div>
+        </div>
+    </nav>
+
+    <div class="consultation-container">
+        <div class="consultation-image"></div>
+        <div class="consultation-form">
+            <div class="consultation-header">
+                <h2 class="text-4xl font-bold text-dark-color mb-4">Request a Consultation</h2>
+                <p class="text-lg text-text-color">Fill out the form below and our team will get in touch with you shortly to discuss your corporate wellness needs.</p>
+            </div>
+            <form id="corporate-form" class="w-full">
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" name="full-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="corporate-email">Corporate Email</label>
+                    <input type="email" id="corporate-email" name="corporate-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="company-name">Company Name</label>
+                    <input type="text" id="company-name" name="company-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <div class="phone-group">
+                        <select id="country-code" name="country-code">
+                            <option value="+1">+1 (USA)</option>
+                            <option value="+91" selected>+91 (India)</option>
+                            <option value="+44">+44 (UK)</option>
+                            </select>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message / Specific Requirements</label>
+                    <textarea id="message" name="message" rows="5"></textarea>
+                </div>
+                <button type="submit" class="submit-btn w-full mt-4">Submit Request</button>
+            </form>
+        </div>
+    </div>
+
+    <div class="notification fixed bottom-8 right-8 bg-primary-color text-white py-4 px-6 rounded-lg shadow-lg opacity-0 transform translate-y-20 z-50 transition-all duration-300 ease-in-out" id="notification">
+        <p id="notification-message"></p>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Form submission for corporate wellness
+            const corporateForm = document.getElementById('corporate-form');
+            corporateForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+
+                // Get form values
+                const fullName = document.getElementById('full-name').value.trim();
+                const corporateEmail = document.getElementById('corporate-email').value.trim();
+                const companyName = document.getElementById('company-name').value.trim();
+                const countryCode = document.getElementById('country-code').value;
+                const phone = document.getElementById('phone').value.trim();
+                const message = document.getElementById('message').value.trim();
+
+                if (!fullName || !corporateEmail || !companyName || !phone) {
+                    showNotification('Please fill in all required fields.', 'error');
+                    return;
+                }
+
+                // In a real application, you would send this data to your backend
+                console.log('Corporate form submitted:', { fullName, corporateEmail, companyName, countryCode, phone, message });
+
+                // Show success message using the shared notification function with dynamic name
+                showNotification(`Thank you for your request, ${fullName}! Our team will contact you within 1 business day.`);
+
+                // Optionally clear the form
+                corporateForm.reset();
+
+                // Redirect after a short delay
+                setTimeout(function() {
+                    window.location.href = 'index.html';
+                }, 3000); // Give time for notification to be seen
+            });
+        });
+    </script>
+</body>
+</html>
